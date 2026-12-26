@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <rect width="512" height="512" rx="112" fill="#141826"/>
+  <!-- blocky bubble: the game -->
+  <path d="M80 104H312V152H344V264H312V296H176V344H128V296H80V264H48V152H80Z" fill="#3ddc97"/>
+  <!-- rounded bubble: the chat -->
+  <path d="M240 200H408a56 56 0 0 1 56 56v80a56 56 0 0 1-56 56h-8v48l-64-48h-96a56 56 0 0 1-56-56v-80a56 56 0 0 1 56-56Z" fill="#7c6cf2" stroke="#141826" stroke-width="16" stroke-linejoin="round"/>
+  <!-- the nexus: linked nodes -->
+  <path d="M258 296H390" stroke="#fff" stroke-width="18" stroke-linecap="round"/>
+  <g fill="#fff"><circle cx="258" cy="296" r="24"/><circle cx="324" cy="296" r="34"/><circle cx="390" cy="296" r="24"/></g>
+</svg>
